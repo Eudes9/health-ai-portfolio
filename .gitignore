@@ -3,3 +3,8 @@ data/
 config.pt 
 history.pt 
 __pycache__/ 
+*.pth 
+config.pt 
+history.pt 
+data/ 
+.ipynb_checkpoints/ 
