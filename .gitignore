@@ -1,10 +1,15 @@
-data/ 
-*.pth 
-config.pt 
-history.pt 
-__pycache__/ 
-*.pth 
-config.pt 
-history.pt 
-data/ 
-.ipynb_checkpoints/ 
+# Données (trop lourdes)
+data/
+*.7z
+*.tar.gz
+
+# Config locale
+config.pt
+history.pt
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+
+# Les modèles CIFAR-10 sont inclus car < 50MB
+# *.pth  ← commenté intentionnellement
